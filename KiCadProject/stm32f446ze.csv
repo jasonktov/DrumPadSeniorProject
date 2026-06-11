@@ -1,0 +1,23 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet,JLCPCB Part Number
+"C1,C2,C3,C4,C9",5,100nF,,,,Capacitor_SMD:C_0805_2012Metric,~,
+"C5,C11",2,10uF,,,,Capacitor_SMD:C_0805_2012Metric,~,
+C6,1,10nF,,,,Capacitor_SMD:C_0805_2012Metric,~,
+"C7,C8",2,1uF,,,,Capacitor_SMD:C_0805_2012Metric,~,
+C10,1,2u2,,,,Capacitor_SMD:C_0805_2012Metric,~,
+C12,1,22uF,,,,Capacitor_SMD:C_0805_2012Metric,~,
+"C13,C14",2,20p,,,,Capacitor_SMD:C_0805_2012Metric,~,
+FB1,1,120R,,,,MyKiCadLib:BLM18SP221SN1B,~,"
+C14709"
+J1,1,AudioJack1,,,,PJ-320B,~,C22355831
+J2,1,AudioJack2,,,,PJ-320B,~,C22355831
+J3,1,AudioJack3,,,,PJ-320B,~,C22355831
+J4,1,AudioJack4,,,,PJ-320B,~,C22355831
+J6,1,Conn_01x04_Pin,,,,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,~,
+J7,1,USB_C_Receptacle_USB2.0_16P,,,,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,https://www.usb.org/sites/default/files/documents/usb_type-c.zip,C165948
+R1,1,10k,,,,Resistor_SMD:R_0805_2012Metric,~,
+"R2,R3",2,5k1,,,,Resistor_SMD:R_0805_2012Metric,~,
+R4,1,1k5,,,,Resistor_SMD:R_0805_2012Metric,~,
+"R5,R6,R7,R8",4,50k,,,,Resistor_SMD:R_0805_2012Metric,~,
+U1,1,AMS1117-3.3,,,,Package_TO_SOT_SMD:SOT-223-3_TabPin2,http://www.advanced-monolithic.com/pdf/ds1117.pdf,C6186
+U2,1,STM32F446RETx,,,,Package_QFP:LQFP-64_10x10mm_P0.5mm,https://www.st.com/resource/en/datasheet/stm32f446re.pdf,C69336
+Y1,1,X50328MSB2GI,,,,X50328MSB2GI,~,C115962
